@@ -17,14 +17,14 @@ Les principaux objectifs sont :
 * Améliorer l’ergonomie et le design de l'application
 * Implémenter un système de "chacun son tour"
 * Permettre d'enchaîner des séquences pour créer un arrangement
-* Ajouter le choix la durée des notes
 * Optimiser la lecture (notamment sur les autres navigateurs)
 
 Objectifs secondaires :
+* Ajouter le choix la durée des notes
 * Exporter un projet en format audio (mp3)
 * Implémenter un chat
 * Fonctionnalités communautaires
-** likes
-** commentaires
-** abonnements
+    * likes
+    * commentaires
+    * abonnements
 
