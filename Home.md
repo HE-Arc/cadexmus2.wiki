@@ -19,6 +19,7 @@ Les principaux objectifs sont :
 * Sauvegarder toutes les modifications automatiquement (modification/ajout/suppression de lignes/notes)
 
 Objectifs secondaires :
+* Restreindre la modification aux lignes créés par l'utilisateur (on ne peut modifier que nos propres lignes)
 * Permettre le choix de la durée(longueur) des notes
 * Permettre d'enchaîner des séquences pour créer un arrangement
 * Exporter un projet en format audio (mp3)
