@@ -14,13 +14,13 @@ Le but de ce projet (CadExMus2) est de reprendre le projet CadExMus en Laravel e
 
 Les principaux objectifs sont :
 * Refaire la structure du projet en utilisant le framework Laravel
-* Améliorer l’ergonomie et le design de l'application
-* Implémenter un système de "chacun son tour"
-* Permettre d'enchaîner des séquences pour créer un arrangement
 * Optimiser la lecture (notamment sur les autres navigateurs)
+* Améliorer l’ergonomie et le design de l'application
+* Sauvegarder toutes les modifications automatiquement (modification/ajout/suppression de lignes/notes)
 
 Objectifs secondaires :
-* Ajouter le choix la durée des notes
+* Permettre le choix de la durée(longueur) des notes
+* Permettre d'enchaîner des séquences pour créer un arrangement
 * Exporter un projet en format audio (mp3)
 * Implémenter un chat
 * Fonctionnalités communautaires
