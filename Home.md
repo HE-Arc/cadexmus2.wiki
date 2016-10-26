@@ -4,7 +4,7 @@ Welcome to the cadexmus2 wiki!
 
 ## Introduction
 
-[CadExMus](http://j4kim.nexgate.ch/trucs/cadexmus/) est une application web développée en 2016 dans le cours Application Web de deuxième année avec Marc Shaeffer. L'application offre un séquenceur partagé qui permet à plusieurs utilisateurs d'éditer de la musique ensemble. Plusieurs fonctionnalités n'ont pas pu être implémentées faute de temps.
+[CadExMus](http://j4kim.nexgate.ch/trucs/cadexmus/home.php) est une application web développée en 2016 dans le cours Application Web de deuxième année avec Marc Shaeffer. L'application offre un séquenceur partagé qui permet à plusieurs utilisateurs d'éditer de la musique ensemble. Plusieurs fonctionnalités n'ont pas pu être implémentées faute de temps.
 
 ## But
 
